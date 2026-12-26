@@ -15,4 +15,4 @@ Cores suaves e coloridas: cada peça com sua cor pastel, sem neon agressivo.
 ## Arquivos
 - `index.html` — o jogo inteiro
 - `manifest.webmanifest`, `icon.svg` — instalar como app no celular
-- `sw.js` — cache `blockfall-v2`
+- `sw.js` — cache `blockfall-v7`

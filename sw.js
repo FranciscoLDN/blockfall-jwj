@@ -1,5 +1,5 @@
-/* Blockfall v2 — cache do jogo para abrir rápido e jogar offline */
-const CACHE = "blockfall-v2";
+/* Blockfall v7 — cache do jogo para abrir rápido e jogar offline */
+const CACHE = "blockfall-v7";
 const ARQUIVOS = ["./", "index.html", "manifest.webmanifest", "icon.svg"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQUIVOS)).then(() => self.skipWaiting()));
